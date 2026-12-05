@@ -1,0 +1,57 @@
+{
+  "bloc/weather_bloc.dart": {
+    "mtime": 1786260489.5119178,
+    "ast_hash": "6a66d8dafaacca0ca206acaef247199b",
+    "semantic_hash": "6a66d8dafaacca0ca206acaef247199b"
+  },
+  "bloc/weather_event.dart": {
+    "mtime": 1786259628.8026924,
+    "ast_hash": "d5234adbab6b20c9d1386d9fa7ea7052",
+    "semantic_hash": "d5234adbab6b20c9d1386d9fa7ea7052"
+  },
+  "bloc/weather_state.dart": {
+    "mtime": 1786260528.9623907,
+    "ast_hash": "ae01261cff33e8061af9908acb86b397",
+    "semantic_hash": "ae01261cff33e8061af9908acb86b397"
+  },
+  "data/data_provider/weather_data_provider.dart": {
+    "mtime": 1786276818.74681,
+    "ast_hash": "391afa9c2df299085615cdce1c1df1c8",
+    "semantic_hash": "391afa9c2df299085615cdce1c1df1c8"
+  },
+  "data/repository/weather_repository.dart": {
+    "mtime": 1786275765.4782035,
+    "ast_hash": "612058b72cacd5c640c2cb0725ca9104",
+    "semantic_hash": "612058b72cacd5c640c2cb0725ca9104"
+  },
+  "main.dart": {
+    "mtime": 1786273512.7981372,
+    "ast_hash": "79cf0a833e9e5a73d58dd832196b7ada",
+    "semantic_hash": "79cf0a833e9e5a73d58dd832196b7ada"
+  },
+  "models/weather_model.dart": {
+    "mtime": 1786276038.3742802,
+    "ast_hash": "c153fc54af164d276ab69a10fe25c826",
+    "semantic_hash": "c153fc54af164d276ab69a10fe25c826"
+  },
+  "presentation/screens/weather_screen.dart": {
+    "mtime": 1786276596.7849708,
+    "ast_hash": "a5a473c6743ae2daf47f6dcb64991fb3",
+    "semantic_hash": "a5a473c6743ae2daf47f6dcb64991fb3"
+  },
+  "presentation/widgets/additional_info_item.dart": {
+    "mtime": 1784291213.4528503,
+    "ast_hash": "e86e16229c09c6972c24c651585c7cc4",
+    "semantic_hash": "e86e16229c09c6972c24c651585c7cc4"
+  },
+  "presentation/widgets/hourly_forcast_item.dart": {
+    "mtime": 1784458316.1988325,
+    "ast_hash": "0308945960c70fa82b5e0a405f1f2bbc",
+    "semantic_hash": "0308945960c70fa82b5e0a405f1f2bbc"
+  },
+  "secrets.dart": {
+    "mtime": 1784456791.3559957,
+    "ast_hash": "ce542946e5a55302340a25c71597223d",
+    "semantic_hash": "ce542946e5a55302340a25c71597223d"
+  }
+}

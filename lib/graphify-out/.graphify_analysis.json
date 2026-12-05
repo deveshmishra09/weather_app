@@ -1,0 +1,229 @@
+{
+  "communities": {
+    "0": [
+      "list",
+      "models_weather_model",
+      "models_weather_model_copywith",
+      "models_weather_model_currenthumidity",
+      "models_weather_model_currentpressure",
+      "models_weather_model_currentsky",
+      "models_weather_model_currenttemp",
+      "models_weather_model_currentweatherdata",
+      "models_weather_model_currentwindspeed",
+      "models_weather_model_forecastlist",
+      "models_weather_model_fromjson",
+      "models_weather_model_frommap",
+      "models_weather_model_operator",
+      "models_weather_model_tojson",
+      "models_weather_model_tomap",
+      "models_weather_model_tostring"
+    ],
+    "1": [
+      "icondata",
+      "package_flutter_material_dart",
+      "presentation_widgets_additional_info_item",
+      "presentation_widgets_additional_info_item_additionalinfoitem",
+      "presentation_widgets_additional_info_item_build",
+      "presentation_widgets_additional_info_item_icon",
+      "presentation_widgets_additional_info_item_label",
+      "presentation_widgets_additional_info_item_value",
+      "presentation_widgets_hourly_forcast_item",
+      "presentation_widgets_hourly_forcast_item_build",
+      "presentation_widgets_hourly_forcast_item_hourlyforcastitem",
+      "presentation_widgets_hourly_forcast_item_icon",
+      "presentation_widgets_hourly_forcast_item_temperature",
+      "presentation_widgets_hourly_forcast_item_time",
+      "statelesswidget"
+    ],
+    "2": [
+      "dart_convert",
+      "data_data_provider_weather_data_provider",
+      "data_data_provider_weather_data_provider_getcurrentweather",
+      "data_data_provider_weather_data_provider_weatherdataprovider",
+      "data_repository_weather_repository",
+      "data_repository_weather_repository_getcurrentweather",
+      "data_repository_weather_repository_weatherdataprovider",
+      "package_http_http_dart",
+      "package_weather_app_data_data_provider_weather_data_provider_dart",
+      "package_weather_app_models_weather_model_dart",
+      "package_weather_app_secrets_dart"
+    ],
+    "3": [
+      "dart_ui",
+      "package_flutter_spinkit_flutter_spinkit_dart",
+      "package_intl_intl_dart",
+      "package_weather_app_presentation_widgets_additional_info_item_dart",
+      "package_weather_app_presentation_widgets_hourly_forcast_item_dart",
+      "presentation_screens_weather_screen",
+      "presentation_screens_weather_screen_createstate",
+      "presentation_screens_weather_screen_weatherscreen",
+      "statefulwidget"
+    ],
+    "4": [
+      "data_repository_weather_repository_weatherrepository",
+      "main",
+      "main_build",
+      "main_main",
+      "main_myapp",
+      "package_flutter_bloc_flutter_bloc_dart",
+      "package_weather_app_bloc_weather_bloc_dart",
+      "package_weather_app_data_repository_weather_repository_dart",
+      "package_weather_app_presentation_screens_weather_screen_dart"
+    ],
+    "5": [
+      "bloc_weather_bloc",
+      "bloc_weather_bloc_getcurrentweather",
+      "bloc_weather_bloc_weatherrepository",
+      "c_users_devesh_desktop_flutter_projects_projects_weather_app_lib_bloc_weather_bloc_error",
+      "c_users_devesh_desktop_flutter_projects_projects_weather_app_lib_bloc_weather_bloc_weathermodel",
+      "models_weather_model_weathermodel",
+      "package_bloc_bloc_dart",
+      "package_flutter_foundation_dart"
+    ],
+    "6": [
+      "bloc",
+      "bloc_weather_bloc_weatherbloc",
+      "c_users_devesh_desktop_flutter_projects_projects_weather_app_lib_bloc_weather_bloc_weatherfailure",
+      "c_users_devesh_desktop_flutter_projects_projects_weather_app_lib_bloc_weather_bloc_weatherinitial",
+      "c_users_devesh_desktop_flutter_projects_projects_weather_app_lib_bloc_weather_bloc_weatherloading",
+      "c_users_devesh_desktop_flutter_projects_projects_weather_app_lib_bloc_weather_bloc_weatherstate",
+      "c_users_devesh_desktop_flutter_projects_projects_weather_app_lib_bloc_weather_bloc_weathersuccess"
+    ],
+    "7": [
+      "annotation_immutable",
+      "c_users_devesh_desktop_flutter_projects_projects_weather_app_lib_bloc_weather_bloc_weatherevent",
+      "c_users_devesh_desktop_flutter_projects_projects_weather_app_lib_bloc_weather_bloc_weatherfetched",
+      "presentation_screens_weather_screen_build",
+      "presentation_screens_weather_screen_weatherscreenstate",
+      "state"
+    ],
+    "8": [
+      "secrets",
+      "secrets_openweatherapikey"
+    ]
+  },
+  "cohesion": {
+    "0": 0.125,
+    "1": 0.1523809523809524,
+    "2": 0.18181818181818182,
+    "3": 0.2222222222222222,
+    "4": 0.2777777777777778,
+    "5": 0.25,
+    "6": 0.42857142857142855,
+    "7": 0.3333333333333333,
+    "8": 1.0
+  },
+  "gods": [
+    {
+      "id": "bloc_weather_bloc_weatherbloc",
+      "label": "WeatherBloc",
+      "degree": 11
+    },
+    {
+      "id": "c_users_devesh_desktop_flutter_projects_projects_weather_app_lib_bloc_weather_bloc_weatherstate",
+      "label": "WeatherState",
+      "degree": 7
+    },
+    {
+      "id": "c_users_devesh_desktop_flutter_projects_projects_weather_app_lib_bloc_weather_bloc_weatherfetched",
+      "label": "WeatherFetched",
+      "degree": 5
+    },
+    {
+      "id": "data_repository_weather_repository_weatherrepository",
+      "label": "WeatherRepository",
+      "degree": 5
+    },
+    {
+      "id": "presentation_screens_weather_screen_weatherscreenstate",
+      "label": "_WeatherScreenState",
+      "degree": 5
+    },
+    {
+      "id": "c_users_devesh_desktop_flutter_projects_projects_weather_app_lib_bloc_weather_bloc_weatherevent",
+      "label": "WeatherEvent",
+      "degree": 4
+    },
+    {
+      "id": "c_users_devesh_desktop_flutter_projects_projects_weather_app_lib_bloc_weather_bloc_weathersuccess",
+      "label": "WeatherSuccess",
+      "degree": 3
+    },
+    {
+      "id": "c_users_devesh_desktop_flutter_projects_projects_weather_app_lib_bloc_weather_bloc_weatherfailure",
+      "label": "WeatherFailure",
+      "degree": 3
+    },
+    {
+      "id": "c_users_devesh_desktop_flutter_projects_projects_weather_app_lib_bloc_weather_bloc_weatherloading",
+      "label": "WeatherLoading",
+      "degree": 3
+    },
+    {
+      "id": "main_myapp",
+      "label": "MyApp",
+      "degree": 3
+    }
+  ],
+  "surprises": [
+    {
+      "source": "build",
+      "target": "WeatherBloc",
+      "source_files": [
+        "presentation/screens/weather_screen.dart",
+        "bloc/weather_bloc.dart"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "_WeatherScreenState",
+      "target": "WeatherBloc",
+      "source_files": [
+        "presentation/screens/weather_screen.dart",
+        "bloc/weather_bloc.dart"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "build",
+      "target": "WeatherRepository",
+      "source_files": [
+        "main.dart",
+        "data/repository/weather_repository.dart"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "connects across different repos/directories; peripheral node `build` unexpectedly reaches hub `WeatherRepository`"
+    },
+    {
+      "source": "build",
+      "target": "WeatherFetched",
+      "source_files": [
+        "presentation/screens/weather_screen.dart",
+        "bloc/weather_event.dart"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "connects across different repos/directories"
+    },
+    {
+      "source": "_WeatherScreenState",
+      "target": "WeatherFetched",
+      "source_files": [
+        "presentation/screens/weather_screen.dart",
+        "bloc/weather_event.dart"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "connects across different repos/directories"
+    }
+  ],
+  "tokens": {
+    "input": 0,
+    "output": 0
+  }
+}
